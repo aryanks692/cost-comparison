@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Price Comparator</string>
+    <string name="search_hint">Enter product name (e.g., laptop, phone)</string>
+    <string name="search">Search</string>
+    <string name="refresh">Refresh</string>
+    <string name="lowest_price">BEST PRICE</string>
+    <string name="no_results">Search for a product to compare prices</string>
+    <string name="product_image">Product Image</string>
+</resources>
